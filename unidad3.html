@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unidad 3 – Portafolio</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<nav class="navbar navbar-dark" style="background-color:#0a58ca;padding:14px 0;box-shadow:0 2px 10px rgba(0,0,0,.1);">
+    <div class="container d-flex justify-content-between align-items-center">
+        <a class="navbar-brand fw-bold" href="index.html" style="color:#fff;"><i class="bi bi-arrow-left me-2"></i>Volver al Portafolio</a>
+        <span style="color:rgba(255,255,255,.7);font-size:.85rem;">Portafolio de Evidencias 2026</span>
+    </div>
+</nav>
+
+<div class="container my-4">
+
+<h2>Unidad 3: Desarrollo de una Interfaz de Programación de Aplicaciones (API)</h2>
+<p>Esta unidad se enfoca en el diseño y desarrollo de APIs propias, utilizando arquitectura REST, endpoints y respuestas HTTP.</p>
+<hr>
+
+<h4>📄 Investigaciones</h4>
+<ul>
+    <li><a href="#" data-bs-toggle="modal" data-bs-target="#modalFrameworks">Frameworks para el desarrollo de APIs</a></li>
+    <li><a href="#" data-bs-toggle="modal" data-bs-target="#modalProcesoAPI">Proceso de desarrollo de una API</a></li>
+</ul>
+<hr>
+
+<h4>🧪 Prácticas</h4>
+<ul>
+    <li><a href="practicas/U3/practica1.html">Práctica – API básica en PHP</a></li>
+    <li><a href="practicas/U3/practica2.html">Práctica – Respuesta JSON</a></li>
+</ul>
+
+</div>
+
+<!-- MODAL: Frameworks -->
+<div class="modal fade" id="modalFrameworks" tabindex="-1">
+    <div class="modal-dialog modal-xl modal-dialog-scrollable"><div class="modal-content">
+        <div class="modal-header bg-primary text-white"><h5 class="modal-title">Frameworks para el desarrollo de APIs</h5><button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button></div>
+        <div class="modal-body">
+<div class="content-card">
+    <h5 class="mb-3" style="color:var(--azul-principal);">Introducción a los Frameworks</h5>
+    <p>Un <b>framework</b> es un entorno de trabajo que proporciona una base estandarizada para desarrollar aplicaciones. En el contexto de APIs, un framework ofrece herramientas, librerías y buenas prácticas que facilitan y aceleran la creación, mantenimiento y seguridad de las interfaces de programación.</p>
+</div>
+<hr>
+<div class="content-card">
+    <h5 class="mb-3" style="color:var(--azul-principal);">Clasificación de Frameworks para APIs</h5>
+    <div class="mb-4 p-3 border-start" style="border-left:4px solid #64b5f6;">
+        <h6 style="color:#0d6efd;"><strong>Frameworks para APIs REST</strong></h6>
+        <ul>
+            <li><b>Express.js (Node.js):</b> Minimalista, flexible y muy popular.</li>
+            <li><b>Laravel (PHP):</b> Framework completo con Eloquent ORM y autenticación.</li>
+            <li><b>Spring Boot (Java):</b> Ideal para aplicaciones empresariales.</li>
+            <li><b>Django REST Framework (Python):</b> Potente con funcionalidades "out-of-the-box".</li>
+            <li><b>Flask (Python):</b> Microframework ligero para APIs pequeñas.</li>
+        </ul>
+    </div>
+    <div class="mb-4 p-3 border-start" style="border-left:4px solid #64b5f6;">
+        <h6 style="color:#0d6efd;"><strong>Frameworks para GraphQL</strong></h6>
+        <ul>
+            <li><b>Apollo Server (Node.js):</b> La implementación más popular de GraphQL.</li>
+            <li><b>Graphene (Python):</b> Se integra con Django y SQLAlchemy.</li>
+        </ul>
+    </div>
+</div>
+<hr>
+<div class="content-card">
+    <h5 class="mb-3" style="color:var(--azul-principal);">Frameworks por Lenguaje</h5>
+    <table class="table table-bordered table-striped">
+        <thead class="table-dark"><tr><th>Lenguaje</th><th>Framework (API REST)</th><th>Framework (API GraphQL)</th></tr></thead>
+        <tbody>
+            <tr><td><b>PHP</b></td><td>Laravel, Symfony, Slim</td><td>Lighthouse, wp-graphql</td></tr>
+            <tr><td><b>JavaScript/TypeScript</b></td><td>Express.js, Fastify, NestJS</td><td>Apollo Server, GraphQL Yoga</td></tr>
+            <tr><td><b>Python</b></td><td>Django REST Framework, FastAPI, Flask</td><td>Graphene, Strawberry</td></tr>
+            <tr><td><b>Java</b></td><td>Spring Boot, JAX-RS</td><td>GraphQL Java, DGS Framework</td></tr>
+            <tr><td><b>C# (.NET)</b></td><td>ASP.NET Core Web API</td><td>GraphQL.NET, Hot Chocolate</td></tr>
+            <tr><td><b>Ruby</b></td><td>Ruby on Rails API mode, Grape</td><td>graphql-ruby</td></tr>
+        </tbody>
+    </table>
+</div>
+<hr>
+<div class="content-card">
+    <h5 class="mb-3" style="color:var(--azul-principal);">Criterios para Seleccionar un Framework</h5>
+    <div class="row">
+        <div class="col-md-6 mb-3"><div class="card h-100"><div class="card-body"><h6 class="card-title" style="color:#0d6efd;">Rendimiento y Escalabilidad</h6><p class="card-text">¿Puede manejar el volumen de peticiones esperado?</p></div></div></div>
+        <div class="col-md-6 mb-3"><div class="card h-100"><div class="card-body"><h6 class="card-title" style="color:#0d6efd;">Curva de Aprendizaje</h6><p class="card-text">¿Tiene buena documentación y comunidad activa?</p></div></div></div>
+        <div class="col-md-6 mb-3"><div class="card h-100"><div class="card-body"><h6 class="card-title" style="color:#0d6efd;">Características de Seguridad</h6><p class="card-text">¿Ofrece protección contra CSRF, XSS, SQL Injection?</p></div></div></div>
+        <div class="col-md-6 mb-3"><div class="card h-100"><div class="card-body"><h6 class="card-title" style="color:#0d6efd;">Ecosistema y Comunidad</h6><p class="card-text">¿Existen librerías y herramientas complementarias?</p></div></div></div>
+    </div>
+    <div class="alert alert-primary"><ul class="mb-0"><li><b>Productividad:</b> Acelera el desarrollo.</li><li><b>Consistencia:</b> Promueve buenas prácticas.</li><li><b>Seguridad:</b> Incluye protecciones contra vulnerabilidades.</li><li><b>Mantenibilidad:</b> Facilita la lectura y actualización del código.</li></ul></div>
+</div>
+<hr>
+<div class="content-card">
+    <h5 class="mb-3" style="color:var(--azul-principal);">Conclusión</h5>
+    <p>La correcta identificación y selección de un framework es un paso crucial en el desarrollo de APIs. La elección dependerá del lenguaje, los requisitos del proyecto y la experiencia del equipo.</p>
+    <h6 class="mt-4" style="color:#0a58ca;">Referencias</h6>
+    <ul class="list-unstyled">
+        <li><i class="bi bi-book me-2" style="color:#0d6efd;"></i>Documentación oficial de Laravel, Express.js, Spring Boot y Django REST Framework.</li>
+        <li><i class="bi bi-file-text me-2" style="color:#0d6efd;"></i>Artículos sobre "API Development Frameworks" en RapidAPI y StackShare.</li>
+    </ul>
+</div>
+        </div>
+        <div class="modal-footer"><button class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button></div>
+    </div></div>
+</div>
+
+<!-- MODAL: Proceso de desarrollo -->
+<div class="modal fade" id="modalProcesoAPI" tabindex="-1">
+    <div class="modal-dialog modal-xl modal-dialog-scrollable"><div class="modal-content">
+        <div class="modal-header bg-primary text-white"><h5 class="modal-title">Proceso de desarrollo de una API</h5><button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button></div>
+        <div class="modal-body">
+<div class="content-card">
+    <h5 class="mb-3" style="color:var(--azul-principal);">Introducción</h5>
+    <p>Desarrollar una API es el proceso de crear un conjunto de reglas y definiciones que permitan a una aplicación comunicarse con otra. Las APIs actúan como capa intermedia que procesa solicitudes y devuelve respuestas en JSON o XML.</p>
+</div>
+<hr>
+<div class="content-card">
+    <h5 class="mb-3" style="color:var(--azul-principal);">Proceso de Desarrollo de una API RESTful</h5>
+    <h6 class="mt-4" style="color:#0d6efd;">1. Definición de Requisitos y Diseño</h6>
+    <ul><li>Identificar los <b>recursos</b> principales (usuarios, productos, pedidos).</li><li>Definir los <b>endpoints</b> y métodos HTTP (GET, POST, PUT, DELETE).</li><li>Seguir los principios REST.</li></ul>
+    <h6 class="mt-4" style="color:#0d6efd;">2. Elección de Tecnologías</h6>
+    <ul><li><b>Lenguaje:</b> PHP, Python, JavaScript (Node.js), Java.</li><li><b>Framework:</b> Laravel, Express.js, Spring Boot, Django REST.</li><li><b>Base de Datos:</b> MySQL, PostgreSQL, MongoDB.</li></ul>
+    <h6 class="mt-4" style="color:#0d6efd;">3. Configuración del Entorno</h6>
+    <ul><li>Instalar lenguaje, framework y dependencias.</li><li>Configurar servidor web y base de datos.</li><li>Usar control de versiones (Git).</li></ul>
+    <h6 class="mt-4" style="color:#0d6efd;">4. Implementación de Endpoints</h6>
+    <ul><li><b>Enrutamiento:</b> definir rutas que responderán a las solicitudes.</li><li><b>Controladores:</b> lógica de negocio para procesar peticiones.</li><li><b>Manejo de errores:</b> devolver códigos HTTP apropiados (400, 404, 500).</li></ul>
+    <h6 class="mt-4" style="color:#0d6efd;">5. Pruebas</h6>
+    <ul><li>Pruebas unitarias e integración.</li><li>Herramientas: Postman, Insomnia, cURL.</li></ul>
+    <h6 class="mt-4" style="color:#0d6efd;">6. Documentación</h6>
+    <ul><li>Especificación OpenAPI (Swagger).</li><li>Documentación interactiva para desarrolladores.</li></ul>
+    <h6 class="mt-4" style="color:#0d6efd;">7. Seguridad</h6>
+    <ul><li>Autenticación: API Keys, JWT, OAuth 2.0.</li><li>Validación y sanitización de entradas.</li><li>Forzar uso de HTTPS.</li></ul>
+    <h6 class="mt-4" style="color:#0d6efd;">8. Despliegue y Mantenimiento</h6>
+    <ul><li>Configurar entorno de producción.</li><li>Monitorear rendimiento y errores.</li><li>Gestionar versiones de la API.</li></ul>
+</div>
+<hr>
+<div class="content-card">
+    <h5 class="mb-3" style="color:var(--azul-principal);">Flujo de una Petición en una API</h5>
+    <ol>
+        <li>El cliente envía una petición HTTP: <code>GET /api/productos/123</code>.</li>
+        <li>El <b>enrutador</b> dirige la petición al <b>controlador</b> adecuado.</li>
+        <li>El controlador valida el token de autenticación.</li>
+        <li>El controlador solicita al <b>modelo</b> los datos de la BD.</li>
+        <li>El modelo consulta la base de datos y retorna resultados.</li>
+        <li>El controlador estructura los datos en JSON.</li>
+        <li>El servidor responde con código HTTP (200 OK) y el JSON.</li>
+    </ol>
+</div>
+<hr>
+<div class="content-card">
+    <h5 class="mb-3" style="color:var(--azul-principal);">Conclusión</h5>
+    <p>El desarrollo de una API es un proceso meticuloso que requiere planificación cuidadosa, implementación robusta y documentación clara. Seguir cada fase es fundamental para crear APIs funcionales, seguras y escalables.</p>
+    <h6 class="mt-4" style="color:#0a58ca;">Referencias</h6>
+    <ul class="list-unstyled">
+        <li><i class="bi bi-book me-2" style="color:#0d6efd;"></i>"RESTful Web APIs" de Leonard Richardson y Mike Amundsen.</li>
+        <li><i class="bi bi-file-text me-2" style="color:#0d6efd;"></i>Guías de desarrollo de APIs de Google Cloud y Microsoft Azure.</li>
+    </ul>
+</div>
+        </div>
+        <div class="modal-footer"><button class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button></div>
+    </div></div>
+</div>
+
+<footer class="bg-dark text-white text-center p-3 mt-4">
+    <p class="mb-0">Portafolio de Evidencias — 2026 | ARGUELLO · MEDRANO · LUCIO</p>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

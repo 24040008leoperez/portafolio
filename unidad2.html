@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unidad 2 – Portafolio</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<nav class="navbar navbar-dark" style="background-color:#0a58ca;padding:14px 0;box-shadow:0 2px 10px rgba(0,0,0,.1);">
+    <div class="container d-flex justify-content-between align-items-center">
+        <a class="navbar-brand fw-bold" href="index.html" style="color:#fff;"><i class="bi bi-arrow-left me-2"></i>Volver al Portafolio</a>
+        <span style="color:rgba(255,255,255,.7);font-size:.85rem;">Portafolio de Evidencias 2026</span>
+    </div>
+</nav>
+
+<div class="container my-4">
+
+<h2>Unidad 2: Implementación de API</h2>
+<p>En esta unidad se estudia el consumo de APIs, métodos HTTP y el manejo de datos en formato JSON.</p>
+<hr>
+
+<h4>📄 Investigaciones</h4>
+<ul>
+    <li><a href="#" data-bs-toggle="modal" data-bs-target="#modalGeo">Geolocalización</a></li>
+    <li><a href="#" data-bs-toggle="modal" data-bs-target="#modalRedes">Redes Sociales</a></li>
+    <li><a href="#" data-bs-toggle="modal" data-bs-target="#modalBD">Bases de Datos</a></li>
+    <li><a href="#" data-bs-toggle="modal" data-bs-target="#modalOnline">Plataformas On-Line</a></li>
+    <li><a href="#" data-bs-toggle="modal" data-bs-target="#modalStreaming">Plataformas Streaming</a></li>
+</ul>
+<hr>
+
+<h4>🧪 Prácticas</h4>
+<ul>
+    <li><a href="practicas/U2/practica1.html">Práctica – Consumo de API REST</a></li>
+</ul>
+
+</div>
+
+<!-- MODAL: Geolocalización -->
+<div class="modal fade" id="modalGeo" tabindex="-1">
+  <div class="modal-dialog modal-xl modal-dialog-scrollable"><div class="modal-content">
+    <div class="modal-header bg-primary text-white"><h5 class="modal-title">Geolocalización</h5><button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button></div>
+    <div class="modal-body">
+<div class="content-card">
+  <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-2"><h4 class="fw-bold mb-0">📍 Geolocalización</h4><span class="badge bg-primary">Unidad 2</span></div>
+  <p class="text-muted mb-3">La <b>geolocalización</b> es la capacidad de identificar la ubicación aproximada o exacta de un dispositivo (latitud/longitud) utilizando diferentes fuentes como <b>GPS</b>, <b>Wi-Fi</b>, <b>red móvil</b> o <b>IP</b>.</p>
+  <div class="row g-3 mb-3">
+    <div class="col-lg-6"><div class="p-3 rounded border bg-light h-100"><h6 class="fw-bold mb-2">🧭 Fuentes de ubicación</h6><ul class="mb-0"><li><b>GPS:</b> alta precisión en exteriores.</li><li><b>Wi-Fi:</b> útil en interiores.</li><li><b>Torres celulares:</b> menor precisión.</li><li><b>Dirección IP:</b> aproximada (ciudad/zona).</li></ul></div></div>
+    <div class="col-lg-6"><div class="p-3 rounded border bg-light h-100"><h6 class="fw-bold mb-2">🧩 ¿Qué datos devuelve?</h6><ul class="mb-0"><li><b>Latitud</b> y <b>longitud</b>.</li><li><b>Precisión</b> (radio estimado en metros).</li><li><b>Altitud</b> (a veces).</li><li><b>Velocidad / dirección</b> (si hay movimiento).</li><li><b>Timestamp</b>.</li></ul></div></div>
+  </div>
+  <h6 class="fw-bold">📌 Comparación de métodos</h6>
+  <div class="table-responsive mb-3">
+    <table class="table table-bordered table-hover align-middle">
+      <thead class="table-secondary"><tr><th>Método</th><th>Precisión</th><th>Funciona mejor en</th><th>Observación</th></tr></thead>
+      <tbody>
+        <tr><td>GPS</td><td>Alta</td><td>Exteriores</td><td>Puede consumir batería.</td></tr>
+        <tr><td>Wi-Fi</td><td>Media/Alta</td><td>Interiores</td><td>Depende de redes cercanas.</td></tr>
+        <tr><td>Red móvil</td><td>Media/Baja</td><td>Zonas con cobertura celular</td><td>Útil sin GPS.</td></tr>
+        <tr><td>IP</td><td>Baja</td><td>Estimación general</td><td>Solo ciudad o región.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <h6 class="fw-bold">🔐 Privacidad y buenas prácticas</h6>
+  <ul class="mb-0"><li>Pedir permiso <b>solo cuando sea necesario</b>.</li><li>Explicar claramente <b>para qué</b> se usará.</li><li>Guardar la ubicación con cuidado (dato sensible).</li><li>Usar la <b>precisión mínima</b> necesaria.</li></ul>
+</div>
+    </div>
+    <div class="modal-footer"><button class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button></div>
+  </div></div>
+</div>
+
+<!-- MODAL: Redes Sociales -->
+<div class="modal fade" id="modalRedes" tabindex="-1">
+  <div class="modal-dialog modal-xl modal-dialog-scrollable"><div class="modal-content">
+    <div class="modal-header bg-primary text-white"><h5 class="modal-title">Redes Sociales</h5><button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button></div>
+    <div class="modal-body">
+<div class="content-card">
+  <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-2"><h4 class="fw-bold mb-0">📱 Redes Sociales</h4><span class="badge bg-info text-dark">Unidad 2</span></div>
+  <p class="text-muted mb-3">Las <b>redes sociales</b> son plataformas digitales que permiten crear perfiles, compartir contenido y comunicarse con otras personas mediante <b>publicaciones</b>, <b>mensajería</b> y <b>comunidades</b>.</p>
+  <div class="row g-3 mb-3">
+    <div class="col-md-6"><div class="p-3 rounded border bg-light"><h6 class="fw-bold mb-2">🔹 Elementos principales</h6><ul class="mb-0"><li><b>Perfil:</b> datos del usuario, foto, biografía.</li><li><b>Feed:</b> lista de contenido recomendada.</li><li><b>Interacciones:</b> likes, comentarios, compartidos.</li><li><b>Mensajes:</b> chat 1 a 1 o grupos.</li></ul></div></div>
+    <div class="col-md-6"><div class="p-3 rounded border bg-light"><h6 class="fw-bold mb-2">⚙️ ¿Cómo deciden qué mostrar?</h6><ul class="mb-0"><li>Intereses y temas que te gustan.</li><li>Interacción (likes, comentarios).</li><li>Tiempo de visualización.</li><li>Relación (amigos, seguidos).</li></ul></div></div>
+  </div>
+  <h6 class="fw-bold">📌 Funcionalidades comunes</h6>
+  <div class="table-responsive mb-3">
+    <table class="table table-bordered table-hover align-middle">
+      <thead class="table-secondary"><tr><th>Funcionalidad</th><th>¿Para qué sirve?</th><th>Ejemplo</th></tr></thead>
+      <tbody>
+        <tr><td>Publicaciones</td><td>Compartir contenido</td><td>Foto, texto, video</td></tr>
+        <tr><td>Reacciones</td><td>Medir interés</td><td>❤️ Like</td></tr>
+        <tr><td>Mensajería</td><td>Comunicación privada</td><td>Chats, grupos</td></tr>
+        <tr><td>Hashtags</td><td>Organizar por tema</td><td>#programación</td></tr>
+        <tr><td>Notificaciones</td><td>Informar actividad</td><td>"Alguien comentó"</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <h6 class="fw-bold">🔐 Seguridad y riesgos</h6>
+  <ul class="mb-3"><li><b>Privacidad:</b> evitar publicar datos sensibles.</li><li><b>Phishing:</b> enlaces falsos.</li><li><b>Configuración:</b> activar <b>2FA</b> cuando sea posible.</li></ul>
+  <div class="alert alert-info mb-0"><b>Dato útil:</b> En proyectos web se pueden integrar redes sociales con <b>OAuth</b> (login con Google/Facebook).</div>
+</div>
+    </div>
+    <div class="modal-footer"><button class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button></div>
+  </div></div>
+</div>
+
+<!-- MODAL: Bases de Datos -->
+<div class="modal fade" id="modalBD" tabindex="-1">
+  <div class="modal-dialog modal-xl modal-dialog-scrollable"><div class="modal-content">
+    <div class="modal-header bg-primary text-white"><h5 class="modal-title">Bases de Datos</h5><button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button></div>
+    <div class="modal-body">
+<div class="content-card">
+  <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-2"><h4 class="fw-bold mb-0">🗄️ Bases de Datos</h4><span class="badge bg-warning text-dark">Unidad 2</span></div>
+  <p class="text-muted mb-3">Una <b>base de datos</b> almacena información de manera organizada para poder <b>consultar</b>, <b>insertar</b>, <b>actualizar</b> y <b>eliminar</b> datos de forma eficiente. Se gestiona con un <b>SGBD</b>.</p>
+  <div class="row g-3 mb-3">
+    <div class="col-lg-6"><div class="p-3 rounded border bg-light"><h6 class="fw-bold mb-2">✅ Relacionales (SQL)</h6><ul class="mb-0"><li>Datos en <b>tablas</b> (filas/columnas).</li><li>Relaciones con <b>llaves</b> (PK/FK).</li><li>Consultas con <b>SQL</b>.</li><li>Ejemplos: MySQL, PostgreSQL.</li></ul></div></div>
+    <div class="col-lg-6"><div class="p-3 rounded border bg-light"><h6 class="fw-bold mb-2">⚡ NoSQL</h6><ul class="mb-0"><li>Modelos flexibles: documentos, grafos, clave-valor.</li><li>Escala muy bien.</li><li>Ejemplos: MongoDB, Redis.</li></ul></div></div>
+  </div>
+  <h6 class="fw-bold">📌 Conceptos clave</h6>
+  <div class="table-responsive mb-3">
+    <table class="table table-bordered table-hover align-middle">
+      <thead class="table-secondary"><tr><th>Concepto</th><th>Descripción</th><th>Ejemplo</th></tr></thead>
+      <tbody>
+        <tr><td>Tabla</td><td>Estructura que guarda registros</td><td>Usuarios, Productos</td></tr>
+        <tr><td>Llave primaria (PK)</td><td>Identificador único por registro</td><td>id_usuario</td></tr>
+        <tr><td>Llave foránea (FK)</td><td>Conecta tablas entre sí</td><td>pedido.id_usuario</td></tr>
+        <tr><td>Índice</td><td>Acelera búsquedas</td><td>Índice por correo</td></tr>
+        <tr><td>Consulta</td><td>Instrucción para obtener/modificar datos</td><td>SELECT, INSERT, UPDATE</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <h6 class="fw-bold">🛡️ Buenas prácticas</h6>
+  <ul class="mb-0"><li><b>Prepared statements</b> para evitar SQL Injection.</li><li>Validar datos (correo válido, campos requeridos).</li><li>Hacer <b>backups</b> y controlar accesos (roles).</li><li>Usar índices donde haya muchas búsquedas.</li></ul>
+</div>
+    </div>
+    <div class="modal-footer"><button class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button></div>
+  </div></div>
+</div>
+
+<!-- MODAL: Plataformas Online -->
+<div class="modal fade" id="modalOnline" tabindex="-1">
+  <div class="modal-dialog modal-xl modal-dialog-scrollable"><div class="modal-content">
+    <div class="modal-header bg-primary text-white"><h5 class="modal-title">Plataformas On-Line</h5><button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button></div>
+    <div class="modal-body">
+<div class="content-card">
+  <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-2"><h4 class="fw-bold mb-0">🌐 Plataformas On-Line</h4><span class="badge bg-success">Unidad 2</span></div>
+  <p class="text-muted mb-3">Una <b>plataforma on-line</b> es un sistema accesible por Internet que ofrece servicios digitales. Normalmente funciona con arquitectura cliente-servidor y puede estar alojada en la nube.</p>
+  <div class="row g-3 mb-3">
+    <div class="col-md-4"><div class="p-3 rounded border bg-light h-100"><h6 class="fw-bold mb-2">🖥️ Frontend</h6><p class="mb-0">Interfaz: HTML, CSS, JS. Lo que ve el usuario.</p></div></div>
+    <div class="col-md-4"><div class="p-3 rounded border bg-light h-100"><h6 class="fw-bold mb-2">⚙️ Backend</h6><p class="mb-0">Lógica y API: PHP, Node, Java, etc.</p></div></div>
+    <div class="col-md-4"><div class="p-3 rounded border bg-light h-100"><h6 class="fw-bold mb-2">🗃️ Base de datos</h6><p class="mb-0">Guarda usuarios, productos, historial, etc.</p></div></div>
+  </div>
+  <h6 class="fw-bold">📌 Características y ejemplos</h6>
+  <div class="table-responsive mb-3">
+    <table class="table table-bordered table-hover align-middle">
+      <thead class="table-secondary"><tr><th>Característica</th><th>¿Qué aporta?</th><th>Ejemplo</th></tr></thead>
+      <tbody>
+        <tr><td>Acceso 24/7</td><td>Disponibilidad global</td><td>Tienda en línea</td></tr>
+        <tr><td>Escalabilidad</td><td>Soporta más usuarios</td><td>Servidor que aumenta recursos</td></tr>
+        <tr><td>Actualizaciones centralizadas</td><td>No reinstalas nada</td><td>Se actualiza el sitio y listo</td></tr>
+        <tr><td>Autenticación</td><td>Controla acceso por roles</td><td>Admin / Usuario</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <h6 class="fw-bold">🔐 Seguridad básica recomendada</h6>
+  <ul class="mb-3"><li><b>HTTPS</b> para cifrar datos.</li><li>Contraseñas con <b>hash</b>.</li><li>Evitar ataques: <b>XSS</b>, <b>CSRF</b>, <b>inyecciones</b>.</li></ul>
+  <div class="alert alert-success mb-0"><b>Ejemplo real:</b> Un sistema escolar online maneja alumnos, materias y calificaciones; requiere login, roles y base de datos.</div>
+</div>
+    </div>
+    <div class="modal-footer"><button class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button></div>
+  </div></div>
+</div>
+
+<!-- MODAL: Streaming -->
+<div class="modal fade" id="modalStreaming" tabindex="-1">
+  <div class="modal-dialog modal-xl modal-dialog-scrollable"><div class="modal-content">
+    <div class="modal-header bg-primary text-white"><h5 class="modal-title">Plataformas Streaming</h5><button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button></div>
+    <div class="modal-body">
+<div class="content-card">
+  <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-2"><h4 class="fw-bold mb-0">🎬 Plataformas Streaming</h4><span class="badge bg-danger">Unidad 2</span></div>
+  <p class="text-muted mb-3">El <b>streaming</b> entrega contenido (video/audio) por Internet en tiempo real o bajo demanda, sin descargar todo el archivo. La calidad puede adaptarse automáticamente según la conexión.</p>
+  <div class="row g-3 mb-3">
+    <div class="col-lg-6"><div class="p-3 rounded border bg-light"><h6 class="fw-bold mb-2">📺 Tipos</h6><ul class="mb-0"><li><b>VOD:</b> ver cuando quieras (catálogo).</li><li><b>Live:</b> transmisión en vivo.</li><li><b>Audio:</b> música y podcasts.</li></ul></div></div>
+    <div class="col-lg-6"><div class="p-3 rounded border bg-light"><h6 class="fw-bold mb-2">🚀 ¿Qué lo hace rápido?</h6><ul class="mb-0"><li><b>CDN:</b> servidores cercanos.</li><li><b>Buffer:</b> precarga para evitar cortes.</li><li><b>Bitrate adaptativo:</b> cambia calidad según Internet.</li></ul></div></div>
+  </div>
+  <h6 class="fw-bold">📌 Conceptos técnicos</h6>
+  <div class="table-responsive mb-3">
+    <table class="table table-bordered table-hover align-middle">
+      <thead class="table-secondary"><tr><th>Concepto</th><th>¿Qué significa?</th><th>Impacto</th></tr></thead>
+      <tbody>
+        <tr><td>Buffering</td><td>Precargar contenido</td><td>Menos pausas</td></tr>
+        <tr><td>Latencia</td><td>Retraso en vivo</td><td>Se nota en eventos live</td></tr>
+        <tr><td>CDN</td><td>Distribución global</td><td>Mejor velocidad</td></tr>
+        <tr><td>Bitrate adaptativo</td><td>Calidad variable</td><td>Evita cortes con mala red</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <h6 class="fw-bold">✅ Ventajas</h6>
+  <ul><li>Acceso inmediato desde muchos dispositivos.</li><li>Calidad adaptable.</li><li>Catálogo grande sin ocupar almacenamiento local.</li></ul>
+  <h6 class="fw-bold">⚠️ Desventajas</h6>
+  <ul class="mb-0"><li>Consume muchos datos móviles.</li><li>Depende de buena conexión.</li><li>Posibles cortes si hay saturación de red.</li></ul>
+</div>
+    </div>
+    <div class="modal-footer"><button class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button></div>
+  </div></div>
+</div>
+
+<footer class="bg-dark text-white text-center p-3 mt-4">
+    <p class="mb-0">Portafolio de Evidencias — 2026 | ARGUELLO · MEDRANO · LUCIO</p>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

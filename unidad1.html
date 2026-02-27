@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unidad 1 – Portafolio</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<nav class="navbar navbar-dark" style="background-color:#0a58ca;padding:14px 0;box-shadow:0 2px 10px rgba(0,0,0,.1);">
+    <div class="container d-flex justify-content-between align-items-center">
+        <a class="navbar-brand fw-bold" href="index.html" style="color:#fff;"><i class="bi bi-arrow-left me-2"></i>Volver al Portafolio</a>
+        <span style="color:rgba(255,255,255,.7);font-size:.85rem;">Portafolio de Evidencias 2026</span>
+    </div>
+</nav>
+
+<div class="container my-4">
+
+<h2>Unidad 1: Introducción al Desarrollo Web Orientado a Servicios</h2>
+<p>Esta unidad introduce los conceptos fundamentales del desarrollo web orientado a servicios, la computación en la nube y las aplicaciones web híbridas.</p>
+<hr>
+
+<h4>📄 Investigaciones</h4>
+<ul>
+    <li><a href="#" data-bs-toggle="modal" data-bs-target="#modalSOA">1. Paradigma del desarrollo de aplicaciones orientadas a servicios</a></li>
+    <li><a href="#" data-bs-toggle="modal" data-bs-target="#modalSOA2">2. Arquitectura Orientada a Servicios (SOA)</a></li>
+</ul>
+<hr>
+
+<h4>🧪 Prácticas</h4>
+<ul>
+    <li><a href="practicas/U1/practica1.html">Práctica 1 – Envío de correos con PHP</a></li>
+    <li><a href="practicas/U1/practica2.html">Práctica 2 – Suscripción</a></li>
+</ul>
+
+</div>
+
+<!-- MODAL: Paradigma -->
+<div class="modal fade" id="modalSOA" tabindex="-1">
+    <div class="modal-dialog modal-xl modal-dialog-scrollable">
+        <div class="modal-content">
+            <div class="modal-header bg-primary text-white">
+                <h5 class="modal-title">Paradigma del desarrollo de aplicaciones orientadas a servicios</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+<div class="content-card">
+    <h5 class="mb-3" style="color: var(--azul-principal);">Introducción</h5>
+    <p>El desarrollo de software ha evolucionado hacia modelos que privilegian la interoperabilidad, la reutilización y la escalabilidad. En este contexto surge el paradigma del desarrollo de aplicaciones orientadas a servicios, el cual se apoya fuertemente en la computación en la nube y en arquitecturas distribuidas.</p>
+    <p>Este enfoque permite construir aplicaciones flexibles que integran diversos servicios, tanto propios como de terceros, optimizando recursos y tiempos de desarrollo.</p>
+</div>
+<hr>
+<div class="content-card">
+    <h5 class="mb-3" style="color: var(--azul-principal);">1. Servicios que se ofrecen en la nube</h5>
+    <p>La computación en la nube proporciona recursos tecnológicos a través de internet bajo demanda. Estos recursos se presentan como servicios, eliminando la necesidad de que las organizaciones mantengan infraestructura física propia.</p>
+    <h6 class="mt-4" style="color:#0d6efd;">Principales tipos de servicios en la nube</h6>
+    <div class="mb-4 p-3 border-start" style="border-left:4px solid #64b5f6;">
+        <h6><strong>Infraestructura como Servicio (IaaS)</strong></h6>
+        <p>Proporciona recursos básicos de infraestructura como servidores virtuales, almacenamiento y redes.</p>
+        <p class="mb-0"><em class="text-muted">Ejemplo:</em> máquinas virtuales, discos en la nube.</p>
+    </div>
+    <div class="mb-4 p-3 border-start" style="border-left:4px solid #64b5f6;">
+        <h6><strong>Plataforma como Servicio (PaaS)</strong></h6>
+        <p>Ofrece un entorno completo para el desarrollo, prueba y despliegue de aplicaciones.</p>
+        <p class="mb-0"><em class="text-muted">Ejemplo:</em> plataformas para desarrollar aplicaciones web sin gestionar servidores.</p>
+    </div>
+    <div class="mb-4 p-3 border-start" style="border-left:4px solid #64b5f6;">
+        <h6><strong>Software como Servicio (SaaS)</strong></h6>
+        <p>Permite el uso de aplicaciones completas accesibles desde un navegador web.</p>
+        <p class="mb-0"><em class="text-muted">Ejemplo:</em> correo electrónico, almacenamiento en línea, herramientas colaborativas.</p>
+    </div>
+    <h6 class="mt-4" style="color:#0d6efd;">Características clave</h6>
+    <ul class="list-group list-group-flush">
+        <li class="list-group-item"><i class="bi bi-check-circle-fill text-success me-2"></i>Acceso remoto mediante internet</li>
+        <li class="list-group-item"><i class="bi bi-check-circle-fill text-success me-2"></i>Escalabilidad según la demanda</li>
+        <li class="list-group-item"><i class="bi bi-check-circle-fill text-success me-2"></i>Pago por uso</li>
+        <li class="list-group-item"><i class="bi bi-check-circle-fill text-success me-2"></i>Alta disponibilidad</li>
+        <li class="list-group-item"><i class="bi bi-check-circle-fill text-success me-2"></i>Reducción de costos operativos</li>
+    </ul>
+</div>
+<hr>
+<div class="content-card">
+    <h5 class="mb-3" style="color: var(--azul-principal);">2. Características de las aplicaciones orientadas a servicios</h5>
+    <p>Las aplicaciones orientadas a servicios se basan en una arquitectura conocida como SOA (Service-Oriented Architecture), donde la funcionalidad del sistema se divide en servicios independientes que se comunican entre sí.</p>
+    <div class="row">
+        <div class="col-md-6 mb-3"><div class="card h-100"><div class="card-body"><h6 class="card-title" style="color:#0d6efd;">Interoperabilidad</h6><p class="card-text">Los servicios pueden comunicarse entre diferentes plataformas, lenguajes y sistemas operativos.</p></div></div></div>
+        <div class="col-md-6 mb-3"><div class="card h-100"><div class="card-body"><h6 class="card-title" style="color:#0d6efd;">Reutilización</h6><p class="card-text">Un mismo servicio puede ser utilizado por múltiples aplicaciones sin necesidad de reescribirlo.</p></div></div></div>
+        <div class="col-md-6 mb-3"><div class="card h-100"><div class="card-body"><h6 class="card-title" style="color:#0d6efd;">Bajo acoplamiento</h6><p class="card-text">Los servicios son independientes entre sí, lo que facilita el mantenimiento y la actualización del sistema.</p></div></div></div>
+        <div class="col-md-6 mb-3"><div class="card h-100"><div class="card-body"><h6 class="card-title" style="color:#0d6efd;">Escalabilidad</h6><p class="card-text">Es posible escalar servicios específicos sin afectar al resto de la aplicación.</p></div></div></div>
+    </div>
+    <div class="alert alert-primary"><ul class="mb-0"><li>Mayor flexibilidad del sistema</li><li>Facilidad de integración con otros sistemas</li><li>Mejor mantenimiento y evolución del software</li></ul></div>
+</div>
+<hr>
+<div class="content-card">
+    <h5 class="mb-3" style="color: var(--azul-principal);">3. Aplicaciones web híbridas (Mashup)</h5>
+    <p>Una aplicación web híbrida o Mashup es una aplicación que combina datos, servicios o funcionalidades provenientes de múltiples fuentes para crear una nueva solución con mayor valor funcional.</p>
+    <ul class="list-group list-group-flush mb-3">
+        <li class="list-group-item">Integración de múltiples servicios web</li>
+        <li class="list-group-item">Uso de APIs públicas o privadas</li>
+        <li class="list-group-item">Enfoque en la experiencia del usuario</li>
+        <li class="list-group-item">Desarrollo rápido y flexible</li>
+        <li class="list-group-item">Dependencia de servicios externos</li>
+    </ul>
+    <div class="row">
+        <div class="col-md-6"><h6 style="color:#0d6efd;">Ventajas</h6><div class="alert alert-success"><ul class="mb-0"><li>Reducción del tiempo de desarrollo</li><li>Aprovechamiento de servicios existentes</li><li>Mayor innovación funcional</li></ul></div></div>
+        <div class="col-md-6"><h6 style="color:#0d6efd;">Desventajas</h6><div class="alert alert-warning"><ul class="mb-0"><li>Dependencia de terceros</li><li>Riesgos de seguridad</li><li>Posibles problemas de disponibilidad</li></ul></div></div>
+    </div>
+</div>
+<hr>
+<div class="content-card">
+    <h5 class="mb-3" style="color:var(--azul-principal);">Conclusión</h5>
+    <p>El paradigma del desarrollo de aplicaciones orientadas a servicios representa una evolución significativa en la ingeniería de software, ya que permite construir sistemas más flexibles, escalables y reutilizables.</p>
+    <h6 class="mt-4" style="color:#0a58ca;">Referencias</h6>
+    <ul class="list-unstyled">
+        <li><i class="bi bi-book me-2" style="color:#0d6efd;"></i>Pressman, R. <em>Ingeniería del Software</em>.</li>
+        <li><i class="bi bi-book me-2" style="color:#0d6efd;"></i>Sommerville, I. <em>Software Engineering</em>.</li>
+        <li><i class="bi bi-file-text me-2" style="color:#0d6efd;"></i>Documentación general sobre SOA y computación en la nube.</li>
+    </ul>
+</div>
+            </div>
+            <div class="modal-footer"><button class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button></div>
+        </div>
+    </div>
+</div>
+
+<!-- MODAL: SOA -->
+<div class="modal fade" id="modalSOA2" tabindex="-1">
+    <div class="modal-dialog modal-xl modal-dialog-scrollable">
+        <div class="modal-content">
+            <div class="modal-header bg-primary text-white">
+                <h5 class="modal-title">Arquitectura Orientada a Servicios (SOA)</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+<div class="content-card">
+    <h5 class="mb-3" style="color:var(--azul-principal);">Introducción</h5>
+    <p>La Arquitectura Orientada a Servicios (SOA) es un enfoque de diseño de software que permite construir sistemas distribuidos a partir de servicios independientes, reutilizables y bien definidos. Estos servicios encapsulan funcionalidades específicas y se comunican entre sí mediante interfaces estandarizadas.</p>
+</div>
+<hr>
+<div class="content-card">
+    <h5 class="mb-3" style="color:var(--azul-principal);">Principios de diseño de SOA</h5>
+    <div class="mb-3"><h6><strong>Bajo acoplamiento</strong></h6><p>Los servicios son independientes entre sí, permitiendo modificaciones sin afectar a otros servicios.</p></div>
+    <div class="mb-3"><h6><strong>Alta cohesión</strong></h6><p>Cada servicio se enfoca en una funcionalidad específica y bien definida.</p></div>
+    <div class="mb-3"><h6><strong>Reutilización</strong></h6><p>Un mismo servicio puede ser utilizado por múltiples aplicaciones o procesos.</p></div>
+    <div class="mb-3"><h6><strong>Interoperabilidad</strong></h6><p>Permite la comunicación entre sistemas desarrollados en distintos lenguajes y plataformas.</p></div>
+    <div class="mb-3"><h6><strong>Abstracción</strong></h6><p>Los detalles internos del servicio se ocultan al consumidor.</p></div>
+    <div class="mb-3"><h6><strong>Descubrimiento</strong></h6><p>Los servicios pueden localizarse dinámicamente mediante registros o catálogos.</p></div>
+    <div class="mb-3"><h6><strong>Composición</strong></h6><p>Los servicios pueden combinarse para crear procesos más complejos.</p></div>
+</div>
+<hr>
+<div class="content-card">
+    <h5 class="mb-3" style="color:var(--azul-principal);">Comparación: SOAP vs REST</h5>
+    <table class="table table-bordered table-striped">
+        <thead class="table-dark"><tr><th>Característica</th><th>SOAP</th><th>REST</th></tr></thead>
+        <tbody>
+            <tr><td>Formato</td><td>XML</td><td>JSON / XML</td></tr>
+            <tr><td>Complejidad</td><td>Alta</td><td>Baja</td></tr>
+            <tr><td>Rendimiento</td><td>Menor</td><td>Mayor</td></tr>
+            <tr><td>Flexibilidad</td><td>Baja</td><td>Alta</td></tr>
+            <tr><td>Uso actual</td><td>Sistemas empresariales</td><td>APIs modernas</td></tr>
+        </tbody>
+    </table>
+</div>
+<hr>
+<div class="content-card">
+    <h5 class="mb-3" style="color:var(--azul-principal);">Conclusión</h5>
+    <p>La Arquitectura Orientada a Servicios permite desarrollar sistemas flexibles, interoperables y escalables. El uso de estándares como XML, SOAP, WSDL, UDDI y REST facilita la integración de aplicaciones distribuidas.</p>
+    <h6 class="mt-4" style="color:#0a58ca;">Referencias</h6>
+    <ul class="list-unstyled">
+        <li><i class="bi bi-book me-2" style="color:#0d6efd;"></i>Pressman, R. <em>Ingeniería del Software</em>.</li>
+        <li><i class="bi bi-book me-2" style="color:#0d6efd;"></i>Sommerville, I. <em>Software Engineering</em>.</li>
+        <li><i class="bi bi-file-text me-2" style="color:#0d6efd;"></i>Documentación técnica sobre SOA y servicios web.</li>
+    </ul>
+</div>
+            </div>
+            <div class="modal-footer"><button class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button></div>
+        </div>
+    </div>
+</div>
+
+<footer class="bg-dark text-white text-center p-3 mt-4">
+    <p class="mb-0">Portafolio de Evidencias — 2026 | ARGUELLO · MEDRANO · LUCIO</p>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

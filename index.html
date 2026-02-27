@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Portafolio de Evidencias | Desarrollo Web</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+    <div class="container">
+        <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="index.html">
+            <div class="brand-icon-port">
+                <i class="bi bi-journals"></i>
+            </div>
+            Portafolio
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
+                <li class="nav-item"><a class="nav-link" href="bienvenida.html">Bienvenida</a></li>
+                <li class="nav-item"><a class="nav-link" href="unidad1.html">Introducción</a></li>
+                <li class="nav-item"><a class="nav-link" href="unidad2.html">Implementación API</a></li>
+                <li class="nav-item"><a class="nav-link" href="unidad3.html">Desarrollo API</a></li>
+                <li class="nav-item"><a class="nav-link" href="unidad4.html">Implementación</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Espacio para navbar fijo -->
+<div style="height:72px;"></div>
+
+<!-- HEADER -->
+<header class="main-header">
+    <div class="header-container">
+        <div class="header-left">
+            <!-- Logo SVG inline — no depende de archivos externos -->
+            <div class="logo-svg-wrap">
+                <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="64" height="64" rx="14" fill="#0d6efd"/>
+                    <rect x="12" y="16" width="28" height="5" rx="2.5" fill="white"/>
+                    <rect x="12" y="25" width="20" height="4" rx="2" fill="rgba(255,255,255,0.6)"/>
+                    <rect x="12" y="33" width="24" height="4" rx="2" fill="rgba(255,255,255,0.6)"/>
+                    <rect x="12" y="41" width="16" height="4" rx="2" fill="rgba(255,255,255,0.4)"/>
+                    <circle cx="48" cy="44" r="10" fill="#64b5f6"/>
+                    <path d="M44 44l3 3 5-5" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </div>
+            <div>
+                <h1>Portafolio de Evidencias</h1>
+                <p>
+                    Leonardo David Arguello Perez &mdash; Jose Guadalupe Medrano Rivera &mdash; Hugo Ivan Lucio Castillo <br>
+                    Ingeniería en Desarrollo y Gestión de Software | Grupo 5TIDSMC <br>
+                    Desarrollo Web Orientado a Servicios
+                </p>
+            </div>
+        </div>
+    </div>
+</header>
+
+<!-- BIENVENIDA -->
+<section class="bienvenida">
+    <h2>Bienvenido</h2>
+    <p>
+        Este portafolio presenta las evidencias del desarrollo de una aplicación web
+        orientada a servicios, aplicando conceptos de arquitectura SOA y el uso de APIs.
+    </p>
+</section>
+
+<!-- CARDS -->
+<section class="container my-5">
+    <h2 class="text-center mb-5">Unidades del Portafolio</h2>
+    <div class="row g-4">
+
+        <div class="col-md-3">
+            <div class="card h-100">
+                <div class="card-img-container">
+                    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=600&q=80"
+                         alt="Unidad 1" class="card-img"
+                         onerror="this.src='https://placehold.co/600x400/0d6efd/ffffff?text=Unidad+1'">
+                </div>
+                <div class="card-body text-center">
+                    <h5 class="card-title">Unidad 1</h5>
+                    <p class="card-text">Introducción al Desarrollo Web Orientado a Servicios.</p>
+                    <a href="unidad1.html" class="btn btn-primary">Ver contenido</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card h-100">
+                <div class="card-img-container">
+                    <img src="https://images.unsplash.com/photo-1627398242454-45a1465c2479?auto=format&fit=crop&w=600&q=80"
+                         alt="Unidad 2" class="card-img"
+                         onerror="this.src='https://placehold.co/600x400/1e88e5/ffffff?text=Unidad+2'">
+                </div>
+                <div class="card-body text-center">
+                    <h5 class="card-title">Unidad 2</h5>
+                    <p class="card-text">Implementación de Interfaces de Programación de Aplicaciones.</p>
+                    <a href="unidad2.html" class="btn btn-primary">Ver contenido</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card h-100">
+                <div class="card-img-container">
+                    <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=600&q=80"
+                         alt="Unidad 3" class="card-img"
+                         onerror="this.src='https://placehold.co/600x400/64b5f6/ffffff?text=Unidad+3'">
+                </div>
+                <div class="card-body text-center">
+                    <h5 class="card-title">Unidad 3</h5>
+                    <p class="card-text">Desarrollo de una Interfaz de Programación de Aplicaciones.</p>
+                    <a href="unidad3.html" class="btn btn-primary">Ver contenido</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card h-100">
+                <div class="card-img-container">
+                    <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=600&q=80"
+                         alt="Unidad 4" class="card-img"
+                         onerror="this.src='https://placehold.co/600x400/0a58ca/ffffff?text=Unidad+4'">
+                </div>
+                <div class="card-body text-center">
+                    <h5 class="card-title">Unidad 4</h5>
+                    <p class="card-text">Implementación de servicios web en una aplicación completa.</p>
+                    <a href="unidad4.html" class="btn btn-primary">Ver contenido</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 | ARGUELLO · MEDRANO · LUCIO <br>
+    Universidad Tecnológica de Coahuila | Desarrollo Web Orientado a Servicios</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+
+    // 1. Navbar scroll effect
+    window.addEventListener('scroll', function () {
+        const nav = document.getElementById('mainNav');
+        if (window.scrollY > 50) {
+            nav.classList.add('scrolled');
+        } else {
+            nav.classList.remove('scrolled');
+        }
+    });
+
+    // 2. Cards fade-in on scroll
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('animate');
+            }
+        });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.card').forEach(card => observer.observe(card));
+
+    // 3. Typewriter en bienvenida
+    const welcomeTitle = document.querySelector('.bienvenida h2');
+    if (welcomeTitle) {
+        const text = welcomeTitle.textContent;
+        welcomeTitle.textContent = '';
+        let i = 0;
+        function typeWriter() {
+            if (i < text.length) {
+                welcomeTitle.textContent += text.charAt(i++);
+                setTimeout(typeWriter, 60);
+            }
+        }
+        setTimeout(typeWriter, 400);
+    }
+
+    // 4. Partículas flotantes
+    const container = document.createElement('div');
+    container.style.cssText = 'position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:-1;overflow:hidden;';
+    document.body.appendChild(container);
+    for (let i = 0; i < 18; i++) {
+        const p = document.createElement('div');
+        const size = Math.random() * 18 + 6;
+        p.style.cssText = `
+            position:absolute;
+            width:${size}px;height:${size}px;
+            border-radius:50%;
+            background:rgba(13,110,253,${Math.random() * 0.15 + 0.05});
+            left:${Math.random() * 100}vw;
+            top:${Math.random() * 100}vh;
+            animation:floatParticle ${Math.random() * 12 + 10}s ease-in-out infinite;
+            animation-delay:${Math.random() * 6}s;
+        `;
+        container.appendChild(p);
+    }
+
+    // 5. Botones brillo al cargar
+    document.querySelectorAll('.btn-primary').forEach((btn, i) => {
+        setTimeout(() => {
+            btn.style.boxShadow = '0 0 18px rgba(13,110,253,0.55)';
+            setTimeout(() => btn.style.boxShadow = '', 900);
+        }, i * 250 + 800);
+    });
+
+    // 6. Ripple en header
+    const header = document.querySelector('.main-header');
+    if (header) {
+        header.addEventListener('click', function (e) {
+            const ripple = document.createElement('div');
+            const rect = this.getBoundingClientRect();
+            const size = Math.max(rect.width, rect.height);
+            ripple.style.cssText = `
+                position:absolute;width:${size}px;height:${size}px;
+                left:${e.clientX - rect.left - size/2}px;
+                top:${e.clientY - rect.top - size/2}px;
+                border-radius:50%;background:rgba(13,110,253,0.08);
+                transform:scale(0);animation:ripple 0.6s linear;pointer-events:none;
+            `;
+            this.style.position = 'relative';
+            this.style.overflow = 'hidden';
+            this.appendChild(ripple);
+            setTimeout(() => ripple.remove(), 600);
+        });
+    }
+});
+</script>
+
+<style>
+/* Extra animations inline para garantizar que funcionan */
+@keyframes floatParticle {
+    0%,100% { transform: translateY(0) rotate(0deg); }
+    33%      { transform: translateY(-30px) rotate(120deg); }
+    66%      { transform: translateY(15px) rotate(240deg); }
+}
+@keyframes ripple {
+    to { transform:scale(4); opacity:0; }
+}
+.card { opacity:0; transform:translateY(30px); }
+.card.animate { animation: cardFadeIn 0.7s ease-out forwards; }
+.card:nth-child(1) .card { animation-delay:0.1s; }
+.card:nth-child(2) .card { animation-delay:0.2s; }
+.card:nth-child(3) .card { animation-delay:0.3s; }
+.card:nth-child(4) .card { animation-delay:0.4s; }
+@keyframes cardFadeIn {
+    to { opacity:1; transform:translateY(0); }
+}
+#mainNav { background-color: var(--azul-oscuro) !important; transition: box-shadow 0.3s ease; }
+#mainNav.scrolled { box-shadow: 0 5px 25px rgba(13,110,253,0.25); }
+.brand-icon-port {
+    width:34px;height:34px;background:rgba(255,255,255,0.15);
+    border-radius:8px;display:flex;align-items:center;justify-content:center;
+    font-size:1rem;
+}
+.logo-svg-wrap { animation: float 3s ease-in-out infinite; flex-shrink:0; }
+</style>
+
+</body>
+</html>
